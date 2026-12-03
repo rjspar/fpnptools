@@ -35,6 +35,14 @@ export default async function Home() {
               </Link>
             ) : null}
             {hasRole(member, "partner") ? (
+              <a className="card rv d3" href="/visie">
+                <span className="tag mono">Partners</span>
+                <h3>Visie 2031</h3>
+                <p>Jouw partner in transformatie. Het verhaal voor het partneroverleg van 10 december, plus een mock-up van de website.</p>
+                <span className="go">Bekijk de visie →</span>
+              </a>
+            ) : null}
+            {hasRole(member, "partner") ? (
               <Link className="card rv d3" href="/governance">
                 <span className="tag mono">Partners</span>
                 <h3>Governance</h3>
