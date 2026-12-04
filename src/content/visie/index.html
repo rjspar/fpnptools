@@ -103,6 +103,16 @@ body.ext .snd{color:var(--donker);border-color:var(--hair);background:linear-gra
 
 /* beeld */
 .g2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:center;margin-top:56px}
+.cols{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;align-items:end;height:340px}
+.col{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;text-align:center}
+.col i{display:block;width:100%;height:0;border-radius:8px 8px 3px 3px;background:linear-gradient(var(--mint),rgba(94,200,214,.5));transition:height 1.4s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d,0)*1ms)}
+.in .col i{height:calc(var(--h) * .72)}
+.col .v{font-size:14px;font-weight:800;color:var(--muted);white-space:nowrap}
+.col b{font-size:14px;font-weight:800}
+.col small{font-size:13px;color:var(--muted)}
+.col.hi i{background:linear-gradient(var(--gold),rgba(224,173,79,.55))}.col.hi .v{color:var(--gold);font-size:17px}
+.col.ex i{opacity:.55}
+@media(max-width:600px){.col small{display:none}.col .v{font-size:12px}.col b{font-size:12px}}
 .bars{display:flex;flex-direction:column;gap:22px}
 .bar .lab{display:flex;justify-content:space-between;gap:12px;font-weight:800;margin-bottom:8px}
 .bar .lab span{color:var(--muted);font-weight:600;white-space:nowrap}
@@ -386,16 +396,12 @@ body.ext #extern{display:block}
 
   <section class="band" id="beeld" data-dot="2031">
     <div class="wrap">
-      <span class="k rv">Het beeld over vijf jaar</span>
-      <h2 class="rv" style="margin-top:12px;max-width:14em">2031. Vier keer zo groot, net zo persoonlijk.</h2>
+      <span class="k rv">Het beeld over vijf jaar, en verder</span>
+      <h2 class="rv" style="margin-top:12px;max-width:14em">2031. Twee keer zo groot, net zo persoonlijk.</h2>
       <div class="g2">
         <div class="rv" id="bars">
-          <div class="bars">
-            <div class="bar"><div class="lab">Nu<span>ca. € 2,5 mln</span></div><div class="tr"><div class="fl" style="--w:25%"></div></div></div>
-            <div class="bar"><div class="lab">2029, verdubbeld<span>ca. € 5 mln</span></div><div class="tr"><div class="fl" style="--w:50%"></div></div></div>
-            <div class="bar"><div class="lab">2031, nog eens verdubbeld<span>ca. € 10 mln</span></div><div class="tr"><div class="fl" style="--w:100%"></div></div></div>
-          </div>
-          <p class="note">Omzet is een gevolg van werk dat bij de missie past. Geen doel op zich.</p>
+          <div class="cols" role="img" aria-label="Omzet in miljoen euro per jaar, 2027 tot 2036"><div class="col" style="--h:24.0%"><span class="v">2,5</span><i></i><b>2027</b><small>0%</small></div><div class="col" style="--h:30.0%"><span class="v">3,1</span><i></i><b>2028</b><small>+25%</small></div><div class="col" style="--h:37.5%"><span class="v">3,9</span><i></i><b>2029</b><small>+25%</small></div><div class="col" style="--h:43.3%"><span class="v">4,5</span><i></i><b>2030</b><small>+15%</small></div><div class="col hi" style="--h:49.8%"><span class="v">5,2</span><i></i><b>2031</b><small>+15%</small></div><div class="col" style="--h:57.2%"><span class="v">6,0</span><i></i><b>2032</b><small>+15%</small></div><div class="col" style="--h:65.6%"><span class="v">6,8</span><i></i><b>2033</b><small>+15%</small></div><div class="col" style="--h:75.5%"><span class="v">7,9</span><i></i><b>2034</b><small>+15%</small></div><div class="col ex" style="--h:86.8%"><span class="v">9,0</span><i></i><b>2035</b><small>+15%</small></div><div class="col hi ex" style="--h:100.0%"><span class="v">10,4</span><i></i><b>2036</b><small>+15%</small></div></div>
+          <p class="note">Omzet in € mln, 2027 op € 2,5 mln. Eerst rustig, dan twee jaar 25%, daarna 15% per jaar. 2035 en 2036 doorgetrokken op 15%. Omzet is een gevolg van werk dat bij de missie past, geen doel op zich.</p>
         </div>
         <div class="ring rv" id="ring">
           <svg viewBox="0 0 400 400" id="ringsvg" aria-hidden="true"></svg>
@@ -580,7 +586,7 @@ body.ext #extern{display:block}
   <section class="boot" id="boot" data-dot="Eén boot">
     <div class="stick">
       <div class="bt">
-        <div class="bs" id="bs1"><span class="k">Ons beeld</span><p class="quote glow">Nu zit ieder nog in zijn eigen bootje.</p><p class="lead">Losse trainingen, losse afdelingen, losse belangen. Iedereen roeit voor zich, en het lek zit altijd aan de andere kant.</p></div>
+        <div class="bs" id="bs1"><span class="k">Ons beeld</span><p class="quote glow">Vaak zit ieder in zijn eigen bootje.</p><p class="lead">Mensen, teams, afdelingen, partijen aan tafel. Ieder roeit voor zich, en het lek zit altijd aan de andere kant.</p></div>
         <div class="bs" id="bs2"><span class="k">Van fragmentatie naar eenheid</span><p class="quote glow">Tot we samen in één boot stappen.</p><p class="lead">Meerdere partijen, één boot, op weg naar de overkant. Dan heeft het geen zin te zeggen dat het lek aan de kant van de ander zit.</p></div>
         <div class="bs" id="bs3"><h2 class="glow">Following Purpose &amp; Passion</h2><p class="lead">Jouw partner in transformatie. Samen naar de overkant.</p><span class="by">Het beeld komt uit Davids onderhandelpropositie, de zin over het lek van Stein</span></div>
       </div>
