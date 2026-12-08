@@ -414,8 +414,9 @@ body.arc .dots,body.arc .prog{display:none}
         </div>
         <div class="lyp" id="lyp" aria-live="polite"></div>
       </div>
-      <p class="quote rv" style="margin-top:64px">Wat daar stokt, gaat voor.</p>
-      <p class="lead rv" style="margin-top:14px">Wij werken op al die lagen, en weten waar we moeten beginnen.</p>
+      <p class="quote rv" style="margin-top:64px">Storingen hebben voorrang.</p>
+      <p class="quote rv" style="margin-top:14px;color:var(--mint)">De inhoud kan nooit verder komen dan de relatie kan dragen.</p>
+      <p class="lead rv" style="margin-top:18px">Wij werken op al die lagen, en weten waar we moeten beginnen.</p>
     </div>
   </section>
 
@@ -869,7 +870,7 @@ $('#team').innerHTML=PARTNERS.map(p=>`<figure><div class="ph">${ph(p[2])||initia
 {
   const LY=[["Inhoud","Waar gaat het over?","Het vraagstuk zoals het op tafel ligt. Hier begint het gesprek meestal."],["Procedure","Hoe pakken we het samen aan?","Rollen, afspraken en de weg ernaartoe."],["Relatie","Hoe staan we tot elkaar?","Vertrouwen, posities, wat er tussen mensen speelt."],["Gevoel","Wat voelen mensen?","Zorg, weerstand, energie. Hier wordt het vaak beslist."]];
   const box=$('#layers');box.insertAdjacentHTML('beforeend',LY.map((l,i)=>`<button type="button" class="ly l${i}" data-i="${i}"><b>${l[0]}</b><span>${l[1]}</span></button>`).join(''));
-  const pick=i=>{$$('.ly').forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)});const l=LY[i];$('#lyp').innerHTML=`<span class="k">${i===0?'Boven water':'Onder de oppervlakte'}</span><h3>${l[0]}</h3><p style="color:var(--cream)">${l[1]}</p><p>${l[2]}</p><p class="note" style="margin-top:4px">Het trappetje dat we al gebruiken. Storingen hebben voorrang.</p>`};
+  const pick=i=>{$$('.ly').forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)});const l=LY[i];$('#lyp').innerHTML=`<span class="k">${i===0?'Boven water':'Onder de oppervlakte'}</span><h3>${l[0]}</h3><p style="color:var(--cream)">${l[1]}</p><p>${l[2]}</p><p class="note" style="margin-top:4px">Het trappetje dat we al gebruiken.</p>`};
   $$('.ly').forEach(b=>b.addEventListener('click',()=>pick(+b.dataset.i)));pick(3);
 }
 
