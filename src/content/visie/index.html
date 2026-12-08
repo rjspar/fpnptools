@@ -478,7 +478,7 @@ body.arc .dots,body.arc .prog{display:none}
         <ul class="iwl">
           <li class="rv"><b>Zelf</b><span>Transformatie begint bij jezelf. Bij bewustwording, en bij je eigen houding.</span></li>
           <li class="rv"><b>Team</b><span>Ze wordt zichtbaar in een team. Wat in de relatie speelt, komt op tafel.</span></li>
-          <li class="rv"><b>Organisatie</b><span>Ze krijgt vorm in een organisatie. In leiderschap, in cultuur en in hoe het werk is ingericht.</span></li>
+          <li class="rv"><b>Organisatie</b><span>Ze krijgt vorm in een organisatie. In leiderschap en in hoe het werk is ingericht.</span></li>
           <li class="rv"><b>Wereld</b><span>Ze werkt door in de wereld om ons heen. Dialoog in tijden van polarisatie. Vrede met jezelf, met anderen en met de wereld om je heen.</span></li>
         </ul>
       </div>
@@ -1011,7 +1011,7 @@ function sprite(){const c=document.createElement('canvas');c.width=c.height=64;c
   const ING=[["Leiderschap","ILS",{Zelf:"L&C, L&T, coaching",Team:"Teamontwikkeling",Organisatie:"Leiderschap gelaagd in de transformatie, van RvB tot teams"}],
     ["Onderhandelen","Harvard",{Zelf:"Alles is Onderhandelen",Team:"Onderhandel Maatwerk, dealbegeleiding",Organisatie:"Onderhandelconsultancy, een eigen propositie: dealbegeleiding rond één onderhandeling en onderhandelregie voor de organisatie"}],
     ["Conflicttransformatie","Chantal",{Zelf:"Masterclass",Team:"Teamdag rond conflict",Organisatie:"Brug tussen partijen, publiek en privaat"}],
-    ["Organisatietransformatie","Jorien",{Zelf:"Altijd samen met leiderschap",Team:"Teams in de transformatie",Organisatie:"Organisatietransformatie langs het OD-model, met cultuur als rode draad"}]];
+    ["Organisatietransformatie","Jorien",{Zelf:"Altijd samen met leiderschap",Team:"Teams in de transformatie",Organisatie:"Organisatietransformatie langs het OD-model"}]];
   const sec=$('#kapstok'),cv=$('#sc'),stick=cv.parentElement;let sel=-1,picked=false,landed=0;
   const lv=$('#lv');lv.innerHTML=ING.map((g,i)=>`<li><button type="button" class="lvl" data-i="${i}"><b></b>${g[0]} <small>${g[1]}</small></button></li>`).join('');
   const select=(i,user)=>{if(user)picked=true;sel=i;$$('.lvl').forEach((b,j)=>{b.classList.toggle('sel',j===i);b.setAttribute('aria-pressed',j===i)});const g=ING[i];
